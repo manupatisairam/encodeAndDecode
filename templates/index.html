@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🕵️‍♂️ Image Steganography</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🕵️‍♂️ Image Steganography App</h1>
+
+        <div class="card">
+            <h2>Encode Message</h2>
+            <form action="/encode" method="POST" enctype="multipart/form-data">
+                <input type="file" name="image" required><br>
+                <textarea name="message" placeholder="Type your secret message..." rows="4"></textarea><br>
+                <button type="submit">Encode & Download</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Decode Message</h2>
+            <form action="/decode" method="POST" enctype="multipart/form-data">
+                <input type="file" name="stego_image" required><br>
+                <button type="submit">Decode</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
